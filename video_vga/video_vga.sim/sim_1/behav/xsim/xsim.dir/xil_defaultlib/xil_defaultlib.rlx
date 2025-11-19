@@ -1,0 +1,17 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_bit_extractor_0_0/sim/design_1_bit_extractor_0_0.v,1763561475,verilog,,C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_v_vid_in_axi4s_0_0/sim/design_1_v_vid_in_axi4s_0_0.v,,design_1_bit_extractor_0_0,,,../../../../video_vga.srcs/sources_1/bd/design_1/ipshared/4fba,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_c_counter_binary_0_0/sim/design_1_c_counter_binary_0_0.vhd,1761052191,vhdl,,,,design_1_c_counter_binary_0_0,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.v,1761053013,verilog,,C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_bit_extractor_0_0/sim/design_1_bit_extractor_0_0.v,,design_1_clk_wiz_0_0,,,../../../../video_vga.srcs/sources_1/bd/design_1/ipshared/4fba,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_clk_wiz.v,1761053012,verilog,,C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.v,,design_1_clk_wiz_0_0_clk_wiz,,,../../../../video_vga.srcs/sources_1/bd/design_1/ipshared/4fba,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_proc_sys_reset_0_0/sim/design_1_proc_sys_reset_0_0.vhd,1761052190,vhdl,,,,design_1_proc_sys_reset_0_0,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_proc_sys_reset_0_1/sim/design_1_proc_sys_reset_0_1.vhd,1763558054,vhdl,,,,design_1_proc_sys_reset_0_1,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_v_tc_0_0/sim/design_1_v_tc_0_0.vhd,1761052303,vhdl,,,,design_1_v_tc_0_0,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/ip/design_1_v_tc_1_0/sim/design_1_v_tc_1_0.vhd,1763558053,vhdl,,,,design_1_v_tc_1_0,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.ip_user_files/bd/design_1/sim/design_1.v,1763560677,verilog,,C:/Users/lucas/video_vga/video_vga.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v,,design_1,,,../../../../video_vga.srcs/sources_1/bd/design_1/ipshared/4fba,,,,,
+C:/Users/lucas/video_vga/video_vga.sim/sim_1/behav/xsim/glbl.v,1573089660,verilog,,,,glbl,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.srcs/sim_1/new/test.vhd,1761060057,vhdl,,,,design_1_wrapper_tb,,,,,,,,
+C:/Users/lucas/video_vga/video_vga.srcs/sources_1/bd/design_1/hdl/design_1_wrapper.v,1761059223,verilog,C:/Users/lucas/video_vga/video_vga.srcs/sim_1/new/test.vhd,,,design_1_wrapper,,,../../../../video_vga.srcs/sources_1/bd/design_1/ipshared/4fba,,,,,
+C:/Users/lucas/video_vga/video_vga.srcs/sources_1/new/bit_extractor.vhd,1761057152,vhdl,,,,bit_extractor,,,,,,,,
